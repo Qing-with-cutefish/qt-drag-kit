@@ -1,0 +1,4 @@
+# Runtime dependency for the Python/Qt components.
+# Tested with Python 3.10+ and PySide6 6.x (Qt 6).
+# The PowerShell legacy component has no Python dependency (Windows PowerShell 5.1).
+PySide6>=6.5

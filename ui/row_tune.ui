@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>row_tune</class>
+ <widget class="QWidget" name="row_tune">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>520</width><height>140</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>列表行高/字号示例（可选）</string>
+  </property>
+  <widget class="QLabel" name="lbl_row_sample">
+   <property name="geometry">
+    <rect><x>16</x><y>30</y><width>488</width><height>48</height></rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Microsoft YaHei UI</family>
+     <pointsize>16</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: #F8FAFC; border: 1px dashed #94A3B8; border-radius: 4px; padding-left: 10px;</string>
+   </property>
+   <property name="text">
+    <string>示例行 A        ✓</string>
+   </property>
+  </widget>
+ </widget>
+</ui>
